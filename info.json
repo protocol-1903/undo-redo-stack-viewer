@@ -1,6 +1,6 @@
 {
   "name": "undo-redo-stack-viewer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "UndoRedoStack Viewer",
   "description": "A tool for viewing the LuaUndoRedoStack, for mod devlopment purposes.",
   "author": "protocol_1903",
