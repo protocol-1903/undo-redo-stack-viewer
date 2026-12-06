@@ -1,0 +1,15 @@
+{
+  "name": "undo-redo-stack-viewer",
+  "version": "1.0.0",
+  "title": "UndoRedoStack Viewer",
+  "description": "A tool for viewing the LuaUndoRedoStack, for mod devlopment purposes.",
+  "author": "protocol_1903",
+  "contact": "https://discord.gg/K3fXMGVc4z",
+  "homepage": "https://github.com/protocol-1903/undo-redo-stack-viewer",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base",
+    "glib",
+    "perel >= 1.2.4"
+  ]
+}
