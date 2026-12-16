@@ -236,6 +236,7 @@ script.on_event(
     defines.events.on_circuit_wire_added,
     defines.events.on_circuit_wire_removed
   }, function(event)
+  if not event.player_index then return end
   update_gui(event.player_index)
 end)
 
