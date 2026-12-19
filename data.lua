@@ -7,11 +7,11 @@
 
 ---@namespace undo-redo-stack-viewer
 
-data:extend{
+data:extend {
   {
     type = "custom-input",
     name = "open-undo-redo-viewer",
     key_sequence = "ALT + Z",
-    action = "lua"
+    action = "lua",
   },
 }
